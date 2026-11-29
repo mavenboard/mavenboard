@@ -1,5 +1,5 @@
 {
- "key": "38f12032",
+ "key": "8de9a523",
  "stars": 0,
  "contributions": 243,
  "repos": 3,
@@ -11,15 +11,15 @@
   ],
   [
    "TypeScript",
-   526089
+   527360
   ],
   [
    "Vue",
-   429011
+   432652
   ],
   [
    "CSS",
-   199972
+   202941
   ],
   [
    "Kotlin",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 12,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 13,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 14,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -145,6 +108,19 @@
     "day": 28,
     "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
